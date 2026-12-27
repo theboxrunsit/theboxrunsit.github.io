@@ -1,0 +1,14 @@
+body { margin: 0; background: #BFEBD8; color: #2B1A12; font: 600 18px/1.6 "Inter", system-ui, sans-serif; }
+main { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.logo { display: block; margin: 0 0 .5rem -1.5rem; }
+h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); line-height: 1.05; font-weight: 800; margin: 0 0 1rem; letter-spacing: -.02em; }
+h2 { font-size: 1.35rem; font-weight: 800; margin: 2.2rem 0 .4rem; }
+p, li { font-weight: 500; }
+.lead { font-size: 1.3rem; line-height: 1.4; font-weight: 600; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #2B1A12; outline-offset: 3px; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.6rem 0; }
+nav a { background: #2B1A12; color: #fff; padding: .55rem 1.1rem; border-radius: .5rem; text-decoration: none; }
+nav a:hover { background: #4a3023; }
+footer { margin-top: 3rem; }
+.text h1 { font-size: 2.4rem; }
